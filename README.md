@@ -117,4 +117,4 @@ python calc_distance_cvusa.py   # Optional: generates cvusa_gps_dict.pkl for GPS
 ---
 
 ## Acknowledgements
-Built directly on top of the official [**HCL-Geo**](https://ojs.aaai.org/index.php/AAAI/article/view/37317) (Cheng et al., AAAI 2026) and **Sample4Geo** (Deuser et al., ICCV 2023) pipelines, using Meta AI's **DINOv2** (`vit_base_patch14_dinov2.lvd142m`) via `timm`.
+Built directly on top of the official [**HCL-Geo**](https://ojs.aaai.org/index.php/AAAI/article/view/37321) (Cheng et al., AAAI 2026) and **Sample4Geo** (Deuser et al., ICCV 2023) pipelines, using Meta AI's **DINOv2** (`vit_base_patch14_dinov2.lvd142m`) via `timm`.
